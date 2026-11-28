@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!--
+  ====================================================================
+  PÁGINA DO ANÚNCIO DO LEEK VI  —  vai para o GitHub Pages.
+  ====================================================================
+  É esta página que você cadastra no campo "Page URL" da AADS, e é ela
+  que o launcher carrega. Assim as visualizações vêm de uma URL real e a
+  AADS aceita (não marca como tráfego inválido).
+
+  Depois de criar a unidade de anúncio na AADS (tamanho 320x100), eles te
+  dão um <iframe>. COLE esse <iframe> dentro da <div id="ad"> abaixo, no
+  lugar do aviso. Exemplo:
+
+    <iframe data-aa="SEU_ID" src="//acceptable.a-ads.com/SEU_ID"
+            style="border:0;padding:0;width:320px;height:100px;overflow:hidden"></iframe>
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=320, initial-scale=1">
+<title>Leek VI</title>
+<style>
+  html,body{margin:0;padding:0;width:320px;height:100px;overflow:hidden;
+    background:#14141a;color:#8a8a99;font:12px/1.4 Segoe UI,system-ui,sans-serif;}
+  #ad{width:320px;height:100px;display:flex;align-items:center;justify-content:center;text-align:center;}
+  .hint{padding:0 14px;}
+  .hint b{color:#b9b9c6;}
+</style>
+</head>
+<body>
+  <div id="ad">
+    <!-- >>> COLE O <iframe> DA AADS AQUI <<< -->
+    <div class="hint">Espaço de <b>publicidade</b>.</div>
+  </div>
+</body>
+</html>
