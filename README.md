@@ -16,6 +16,9 @@ Um launcher + camada de compatibilidade para rodar, no Windows, a build **Xbox S
 - Placa **NVIDIA** (o DLSS da NVIDIA é baixado na primeira vez, do GitHub da própria NVIDIA).
 - A build foi feita para 32 GB de RAM e 12 GB de placa. Em **16 GB / 8 GB** roda, mas pode travar em cenas pesadas — aí o limite é o hardware.
 - A sua cópia do jogo (a pasta com `game_scarlett_master.exe`).
+- caso nao tenha a build e nem o game_scarllett estao aqui abaixo
+- Build: magnet:?xt=urn:btih:465d6a0eac381e68ca77115f44f19f0c968b9590&tr=udp://open.tracker.cl:1337/announce
+- game_scarlett: https://gofile.io/d/5bCESoy1
 
 ### Instalar
 1. Baixe o **LeekVI-Instalador.exe** na aba [Releases](../../releases).
