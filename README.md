@@ -113,3 +113,4 @@ The result must match the one in `SHA256SUMS.txt`. If it doesn't, **don't run it
 The engine and mods are free software under the **GNU GPL v3**. Each version's corresponding source code **ships inside the installer** (`fonte-*.zip` files in the install folder). Built on:
 [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp), [Marvisak/VIctory](https://github.com/Marvisak/VIctory) and the community forks credited in the code.
 The mods use ScriptHook VI / modpapi, NativeDB (CC BY 4.0), MinHook (BSD‑2), Dear ImGui, Zydis and Zycore (MIT).
+portwatch-verify-gxxf4ntvddqi
